@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Abdullah City</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f2454',
+                        secondary: '#d4af37',
+                        light: '#f8f9fa',
+                        dark: '#1a1a1a'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-light">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center">
+                        <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12">
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Home</a>
+                        <a href="about.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">About</a>
+                        <a href="features.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Features</a>
+                        <a href="blogs.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Blogs</a>
+                        <a href="contact.html" class="text-primary font-medium border-b-2 border-secondary px-1 py-2">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="contact.html" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md font-medium transition-all duration-300">Get in Touch</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-primary hover:bg-gray-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col">
+                    <a href="index.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">About</a>
+                    <a href="features.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Features</a>
+                    <a href="blogs.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Blogs</a>
+                    <a href="contact.html" class="text-primary font-medium block px-3 py-2 rounded-md bg-gray-100">Contact</a>
+                    <a href="contact.html" class="bg-primary text-white block px-3 py-2 rounded-md font-medium mt-2 text-center">Get in Touch</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative bg-primary py-20 md:py-28">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1773&q=80" alt="Contact Us" class="w-full h-full object-cover opacity-20">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4" data-aos="fade-up">Contact Us</h1>
+            <p class="text-xl text-gray-200 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">We're here to help you with any questions or inquiries about our properties and services.</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Office Address -->
+                <div class="bg-light p-8 rounded-lg shadow-sm text-center" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-map-marker-alt text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Head Office</h3>
+                    <p class="text-gray-600">Ottomon Empire Plaza opposite amazon mall main GT Road, Islamabad</p>
+                </div>
+                
+                <!-- Phone Number -->
+                <div class="bg-light p-8 rounded-lg shadow-sm text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-phone-alt text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Phone Number</h3>
+                    <p class="text-gray-600">051-111-645-645</p>
+                    <p class="text-gray-600">+92-300-1234567</p>
+                </div>
+                
+                <!-- Email Address -->
+                <div class="bg-light p-8 rounded-lg shadow-sm text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-envelope text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Email Address</h3>
+                    <p class="text-gray-600">info@abdullahcity.com</p>
+                    <p class="text-gray-600">sales@abdullahcity.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div data-aos="fade-right">
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h2 class="text-3xl font-bold text-primary mb-6">Send Us a Message</h2>
+                        <p class="text-gray-600 mb-8">Fill out the form below, and our team will get back to you as soon as possible.</p>
+                        
+                        <form id="contactForm">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label for="name" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                                    <input type="text" id="name" name="name" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50" required>
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                                    <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50" required>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50" required>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="subject" class="block text-gray-700 font-medium mb-2">Subject</label>
+                                <input type="text" id="subject" name="subject" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50" required>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                                <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50" required></textarea>
+                            </div>
+                            
+                            <div class="mb-6">
+                                <label class="inline-flex items-center">
+                                    <input type="checkbox" class="form-checkbox text-primary" required>
+                                    <span class="ml-2 text-gray-700">I agree to the <a href="#" class="text-primary hover:underline">Terms and Conditions</a> and <a href="#" class="text-primary hover:underline">Privacy Policy</a>.</span>
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3 px-6 rounded-md transition-all duration-300">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Map & Office Hours -->
+                <div data-aos="fade-left">
+                    <!-- Map -->
+                    <div class="bg-white p-4 rounded-lg shadow-md mb-8 h-80">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3321.308467635137!2d73.0776!3d33.6651!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDM5JzU0LjQiTiA3M8KwMDQnMzkuNCJF!5e0!3m2!1sen!2s!4v1623825278428!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="rounded-md"></iframe>
+                    </div>
+                    
+                    <!-- Office Hours -->
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold text-primary mb-6">Office Hours</h3>
+                        <ul class="space-y-4">
+                            <li class="flex justify-between items-center pb-2 border-b border-gray-200">
+                                <span class="text-gray-700 font-medium">Monday - Friday</span>
+                                <span class="text-gray-600">9:00 AM - 6:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center pb-2 border-b border-gray-200">
+                                <span class="text-gray-700 font-medium">Saturday</span>
+                                <span class="text-gray-600">10:00 AM - 4:00 PM</span>
+                            </li>
+                            <li class="flex justify-between items-center">
+                                <span class="text-gray-700 font-medium">Sunday</span>
+                                <span class="text-gray-600">Closed</span>
+                            </li>
+                        </ul>
+                        
+                        <div class="mt-8">
+                            <h3 class="text-xl font-bold text-primary mb-4">Need Immediate Assistance?</h3>
+                            <p class="text-gray-600 mb-4">Our customer support team is available during office hours to assist you with any inquiries.</p>
+                            <a href="tel:051-111-645-645" class="inline-flex items-center text-primary hover:text-secondary transition-colors duration-300">
+                                <i class="fas fa-phone-alt mr-2"></i> Call Us Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sales Offices -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-primary mb-4" data-aos="fade-up">Our Sales Offices</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Visit any of our sales offices across Pakistan to learn more about our projects and investment opportunities.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Islamabad Office -->
+                <div class="bg-light rounded-lg overflow-hidden shadow-md" data-aos="fade-up">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1753&q=80" alt="Islamabad Office" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Islamabad (Head Office)</h3>
+                        <p class="text-gray-600 mb-4">Ottomon Empire Plaza opposite amazon mall main GT Road, Islamabad</p>
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-phone-alt text-secondary mr-2"></i>
+                            <span class="text-gray-600">051-111-645-645</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-secondary mr-2"></i>
+                            <span class="text-gray-600">islamabad@abdullahcity.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lahore Office -->
+                <div class="bg-light rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1582650625119-3a31a7f8d15e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1771&q=80" alt="Lahore Office" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Lahore Office</h3>
+                        <p class="text-gray-600 mb-4">123 Main Boulevard, Gulberg III, Lahore</p>
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-phone-alt text-secondary mr-2"></i>
+                            <span class="text-gray-600">042-111-645-645</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-secondary mr-2"></i>
+                            <span class="text-gray-600">lahore@abdullahcity.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Karachi Office -->
+                <div class="bg-light rounded-lg overflow-hidden shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Karachi Office" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Karachi Office</h3>
+                        <p class="text-gray-600 mb-4">456 Clifton Road, Block 5, Karachi</p>
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-phone-alt text-secondary mr-2"></i>
+                            <span class="text-gray-600">021-111-645-645</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-secondary mr-2"></i>
+                            <span class="text-gray-600">karachi@abdullahcity.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-primary mb-4" data-aos="fade-up">Frequently Asked Questions</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Find answers to common questions about our properties, payment plans, and services.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                <!-- FAQ Item 1 -->
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-bold text-primary">How can I book a property in Abdullah City?</h3>
+                        <i class="fas fa-plus text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden mt-4">
+                        <p class="text-gray-600">To book a property in Abdullah City, you can visit any of our sales offices or contact our sales team. You'll need to fill out a booking form and make the initial booking payment. Our team will guide you through the entire process and documentation requirements.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-bold text-primary">What are the payment plan options available?</h3>
+                        <i class="fas fa-plus text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden mt-4">
+                        <p class="text-gray-600">We offer flexible payment plans to suit different budgets and preferences. These include upfront payment options with attractive discounts, as well as installment plans ranging from 3 to 5 years. For detailed information about our payment plans, please visit our Features page or contact our sales team.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-bold text-primary">Is there a transfer fee for selling my property?</h3>
+                        <i class="fas fa-plus text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden mt-4">
+                        <p class="text-gray-600">Yes, there is a transfer fee for selling your property. The fee varies depending on the type and size of the property. Please contact our customer service department for the current transfer fee rates and procedures.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="mb-6 border-b border-gray-200 pb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-bold text-primary">What amenities are available in Abdullah City?</h3>
+                        <i class="fas fa-plus text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden mt-4">
+                        <p class="text-gray-600">Abdullah City offers a wide range of premium amenities, including 24/7 security, underground utilities, parks and recreational areas, sports facilities, educational institutions, healthcare centers, shopping malls, and dedicated commercial zones. For a complete list of amenities, please visit our Features page.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left focus:outline-none">
+                        <h3 class="text-xl font-bold text-primary">Can overseas Pakistanis invest in Abdullah City?</h3>
+                        <i class="fas fa-plus text-primary transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden mt-4">
+                        <p class="text-gray-600">Yes, overseas Pakistanis can invest in Abdullah City. We have special services and assistance for overseas investors, including online booking options, dedicated customer support, and assistance with documentation. We also offer special investment packages designed specifically for overseas Pakistanis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-4">Ready to Invest in Your Future?</h2>
+                    <p class="text-gray-200 mb-6">Join the Abdullah City community today and secure your investment in Pakistan's most promising real estate development.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="features.html" class="bg-white text-primary hover:bg-gray-100 font-bold px-6 py-3 rounded-md transition-all duration-300">Explore Properties</a>
+                        <a href="tel:051-111-645-645" class="bg-secondary hover:bg-secondary/90 text-primary font-bold px-6 py-3 rounded-md transition-all duration-300">Call Now</a>
+                    </div>
+                </div>
+                <div class="hidden lg:block" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1773&q=80" alt="Abdullah City" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12 mb-6">
+                    <p class="text-gray-400 mb-6">Abdullah City Pakistan is a spectacular real estate market combining elegance, advancement and the idea of communal living.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">About Us</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Features</a></li>
+                        <li><a href="blogs.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Blogs</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Features -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Features</h3>
+                    <ul class="space-y-3">
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Residential Properties</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Commercial Spaces</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">CG Farm Houses</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Smart Villas</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Business District</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">Ottomon Empire Plaza opposite amazon mall main GT Road, Islamabad</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-secondary"></i>
+                            <span class="text-gray-400">051-111-645-645</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-secondary"></i>
+                            <span class="text-gray-400">info@abdullahcity.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-gray-400 text-center">&copy; 2023 Abdullah City. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Initialize AOS Animation
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            
+            // Mobile Menu Toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // FAQ Toggles
+            const faqToggles = document.querySelectorAll('.faq-toggle');
+            
+            faqToggles.forEach(toggle => {
+                toggle.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('fa-plus');
+                    icon.classList.toggle('fa-minus');
+                    icon.classList.toggle('rotate-45');
+                });
+            });
+            
+            // Form Validation
+            const contactForm = document.getElementById('contactForm');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Basic validation
+                    const name = document.getElementById('name').value;
+                    const email = document.getElementById('email').value;
+                    const phone = document.getElementById('phone').value;
+                    const subject = document.getElementById('subject').value;
+                    const message = document.getElementById('message').value;
+                    
+                    if (!name || !email || !phone || !subject || !message) {
+                        alert('Please fill in all required fields.');
+                        return;
+                    }
+                    
+                    // Email validation
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(email)) {
+                        alert('Please enter a valid email address.');
+                        return;
+                    }
+                    
+                    // Phone validation
+                    const phoneRegex = /^[0-9\+\-\s]+$/;
+                    if (!phoneRegex.test(phone)) {
+                        alert('Please enter a valid phone number.');
+                        return;
+                    }
+                    
+                    // If all validations pass, you would normally submit the form
+                    // For this demo, we'll just show a success message
+                    alert('Thank you for your message! We will get back to you soon.');
+                    contactForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

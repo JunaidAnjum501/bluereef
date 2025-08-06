@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah City - Premium Real Estate</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f2454',
+                        secondary: '#d4af37',
+                        light: '#f8f9fa',
+                        dark: '#1a1a1a'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-light">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center">
+                        <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12">
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-primary font-medium border-b-2 border-secondary px-1 py-2">Home</a>
+                        <a href="about.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">About</a>
+                        <a href="features.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Features</a>
+                        <a href="blogs.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Blogs</a>
+                        <a href="contact.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="contact.html" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md font-medium transition-all duration-300">Get in Touch</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-primary hover:bg-gray-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col">
+                    <a href="index.html" class="text-primary font-medium block px-3 py-2 rounded-md bg-gray-100">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">About</a>
+                    <a href="features.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Features</a>
+                    <a href="blogs.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Blogs</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Contact</a>
+                    <a href="contact.html" class="bg-primary text-white block px-3 py-2 rounded-md font-medium mt-2 text-center">Get in Touch</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-primary text-white">
+        <!-- Hero Background -->
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1773&q=80" alt="Luxury Real Estate" class="w-full h-full object-cover opacity-20">
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-24 md:py-32">
+            <div class="md:w-2/3" data-aos="fade-right" data-aos-duration="1000">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">Welcome to <span class="text-secondary">Abdullah City</span></h1>
+                <p class="text-xl md:text-2xl mb-8 text-gray-200">A Spectacular Real Estate Market Combining Elegance, Advancement and Communal Living</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="features.html" class="bg-secondary hover:bg-secondary/90 text-primary font-bold px-8 py-4 rounded-md text-center transition-all duration-300">Explore Properties</a>
+                    <a href="contact.html" class="bg-transparent hover:bg-white/10 text-white border-2 border-white font-bold px-8 py-4 rounded-md text-center transition-all duration-300">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Highlight -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Our Premium Offerings</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Discover our range of premium real estate options designed to meet your needs and exceed your expectations.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-light rounded-lg shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Residential Properties" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Residential Properties</h3>
+                        <p class="text-gray-600 mb-4">Luxurious homes designed for modern living with premium amenities and beautiful surroundings.</p>
+                        <a href="features.html" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-light rounded-lg shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1769&q=80" alt="Commercial Spaces" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Commercial Spaces</h3>
+                        <p class="text-gray-600 mb-4">Prime commercial locations perfect for businesses looking to establish their presence.</p>
+                        <a href="features.html" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-light rounded-lg shadow-lg overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Smart Villas" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Smart Villas</h3>
+                        <p class="text-gray-600 mb-4">Cutting-edge smart homes with integrated technology for comfort, security, and convenience.</p>
+                        <a href="features.html" class="text-secondary font-medium hover:text-primary transition-colors duration-300 flex items-center">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section Preview -->
+    <section class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">About Abdullah City</h2>
+                    <p class="text-gray-600 mb-6">Abdullah City is not just about constructing houses; it is about changing the very paradigm of existence. Our mission is creating a synergy between state-of-the-art innovation and ecological responsibility.</p>
+                    <p class="text-gray-600 mb-8">We have made our vision contemporary with the touch of tradition to create an environment that closely suits their expectations. Abdullah City and all its features, including the state endorsed infrastructure technology and launching environment-friendly programs, symbolize the better quality of living for the people of this city.</p>
+                    <a href="about.html" class="bg-primary hover:bg-primary/90 text-white font-medium px-6 py-3 rounded-md inline-block transition-all duration-300">Learn More About Us</a>
+                </div>
+                
+                <div class="relative" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="About Abdullah City" class="rounded-lg shadow-xl w-full">
+                    <div class="absolute -bottom-6 -left-6 bg-secondary text-primary p-4 rounded-lg shadow-lg">
+                        <p class="font-bold text-xl">15+ Years</p>
+                        <p>Of Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">What Our Clients Say</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Hear from our satisfied clients who have found their dream properties with Abdullah City.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-light p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="text-secondary">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Investing in Abdullah City was the best decision we made. The quality of construction, amenities, and overall planning is exceptional. We couldn't be happier with our new home."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-primary">Ahmed Khan</h4>
+                            <p class="text-gray-500 text-sm">Homeowner</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-light p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="text-secondary">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"The commercial space I purchased in Abdullah City has been a game-changer for my business. The location, infrastructure, and support from the management team are outstanding."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-primary">Fatima Zaidi</h4>
+                            <p class="text-gray-500 text-sm">Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-light p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="text-secondary">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"The smart villa we purchased exceeded our expectations. The technology integration is seamless, and the community features make it a perfect place to raise a family."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-primary">Usman Ali</h4>
+                            <p class="text-gray-500 text-sm">Tech Professional</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 md:py-24 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="zoom-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Find Your Dream Property?</h2>
+                <p class="text-xl text-gray-200 mb-8 max-w-3xl mx-auto">Contact us today to schedule a viewing or learn more about our available properties and payment plans.</p>
+                <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-primary font-bold px-8 py-4 rounded-md inline-block transition-all duration-300">Get in Touch Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12 mb-6">
+                    <p class="text-gray-400 mb-6">Abdullah City Pakistan is a spectacular real estate market combining elegance, advancement and the idea of communal living.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">About Us</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Features</a></li>
+                        <li><a href="blogs.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Blogs</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Features -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Features</h3>
+                    <ul class="space-y-3">
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Residential Properties</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Commercial Spaces</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">CG Farm Houses</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Smart Villas</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Business District</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">Ottomon Empire Plaza opposite amazon mall main GT Road, Islamabad</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-secondary"></i>
+                            <span class="text-gray-400">051-111-645-645</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-secondary"></i>
+                            <span class="text-gray-400">info@abdullahcity.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-gray-400 text-center">&copy; 2023 Abdullah City. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

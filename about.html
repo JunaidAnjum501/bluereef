@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Abdullah City</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f2454',
+                        secondary: '#d4af37',
+                        light: '#f8f9fa',
+                        dark: '#1a1a1a'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-light">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center">
+                        <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12">
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Home</a>
+                        <a href="about.html" class="text-primary font-medium border-b-2 border-secondary px-1 py-2">About</a>
+                        <a href="features.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Features</a>
+                        <a href="blogs.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Blogs</a>
+                        <a href="contact.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="contact.html" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md font-medium transition-all duration-300">Get in Touch</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-primary hover:bg-gray-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col">
+                    <a href="index.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Home</a>
+                    <a href="about.html" class="text-primary font-medium block px-3 py-2 rounded-md bg-gray-100">About</a>
+                    <a href="features.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Features</a>
+                    <a href="blogs.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Blogs</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Contact</a>
+                    <a href="contact.html" class="bg-primary text-white block px-3 py-2 rounded-md font-medium mt-2 text-center">Get in Touch</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative bg-primary py-20 md:py-28">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1773&q=80" alt="About Us" class="w-full h-full object-cover opacity-20">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4" data-aos="fade-up">About Abdullah City</h1>
+            <p class="text-xl text-gray-200 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Learn about our vision, mission, and the team behind Pakistan's premier real estate development.</p>
+        </div>
+    </section>
+
+    <!-- CEO Message Section -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1" data-aos="fade-right">
+                    <div class="mb-6 inline-block">
+                        <span class="bg-secondary/20 text-secondary px-4 py-2 rounded-full font-medium">CEO's Message</span>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">Chairman Ch. Asim Aziz</h2>
+                    <p class="text-gray-600 mb-4">I am honored to present to you Abdullah City Pakistan, it is a spectacular real Pakistan real estate market. I am the CEO of the project and it is my distinct pleasure to present this revolutionary offer that combines elegance, advancement and the idea of communal living.</p>
+                    <p class="text-gray-600 mb-4">It is not just another piece of architecture but the assurance of a prosperous society. We have made our vision contemporary with the touch of tradition to create an environment that closely suits their expectations.</p>
+                    <p class="text-gray-600 mb-4">Abdullah City and all its features, including the state endorsed infrastructure technology and launching environment-friendly programs, symbolize the better quality of living for the people of this city. It's more than just a home; it is the center of experience that aims to create change, offering a better living standard.</p>
+                    <div class="mt-8">
+                        <div class="flex items-center">
+                            <img src="https://via.placeholder.com/150x150?text=CEO" alt="CEO" class="w-16 h-16 rounded-full mr-4 border-2 border-secondary">
+                            <div>
+                                <h4 class="font-bold text-primary">Ch. Asim Aziz</h4>
+                                <p class="text-gray-500">Chairman & CEO</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80" alt="CEO" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Our Mission & Vision</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Guided by our core values, we are committed to creating sustainable and innovative living spaces.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Mission -->
+                <div class="bg-white p-8 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-primary/10 p-4 rounded-full mr-4">
+                            <i class="fas fa-bullseye text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary">Our Mission</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">At Abdullah City, we are redefining the perspective of modern living in Pakistan. This is not just about constructing houses; it is about changing the very paradigm of existence.</p>
+                    <p class="text-gray-600">Our mission is creating a synergy between state-of-the-art innovation and ecological responsibility, thus putting us in a league of few real estate entities. We aim to deliver not just properties but complete lifestyle solutions that enhance the quality of life for our residents.</p>
+                </div>
+                
+                <!-- Vision -->
+                <div class="bg-white p-8 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-primary/10 p-4 rounded-full mr-4">
+                            <i class="fas fa-eye text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary">Our Vision</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">We strive to be excellent in all that we do. We pride ourselves in going the extra mile from established standards to build sustainable ecosystems.</p>
+                    <p class="text-gray-600">At Abdullah City, we do not build structures but our futures define new paradigms and add value to people's existence. Being one of its kind and a reliable partner, our collective aim is to make a positive impact on our customers lives while setting benchmarks on creating a legacy of excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Our Core Values</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">The principles that guide our decisions and define our approach to real estate development.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Value 1 -->
+                <div class="p-6 border border-gray-200 rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-primary/10 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-medal text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Excellence</h3>
+                    <p class="text-gray-600">We strive for excellence in every aspect of our development, from planning to execution and beyond.</p>
+                </div>
+                
+                <!-- Value 2 -->
+                <div class="p-6 border border-gray-200 rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-primary/10 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-leaf text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Sustainability</h3>
+                    <p class="text-gray-600">We are committed to creating environmentally responsible developments that minimize ecological impact.</p>
+                </div>
+                
+                <!-- Value 3 -->
+                <div class="p-6 border border-gray-200 rounded-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-primary/10 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-lightbulb text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Innovation</h3>
+                    <p class="text-gray-600">We embrace cutting-edge technologies and innovative approaches to create modern living spaces.</p>
+                </div>
+                
+                <!-- Value 4 -->
+                <div class="p-6 border border-gray-200 rounded-lg" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-primary/10 p-4 rounded-full inline-block mb-4">
+                        <i class="fas fa-handshake text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Integrity</h3>
+                    <p class="text-gray-600">We conduct our business with the highest standards of honesty, transparency, and ethical practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Meet Our Leadership Team</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">The experienced professionals behind Abdullah City's success and vision.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80" alt="Team Member" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-1">Ch. Asim Aziz</h3>
+                        <p class="text-gray-500 mb-4">Chairman & CEO</p>
+                        <p class="text-gray-600 mb-4">With over 20 years of experience in real estate development, Ch. Asim Aziz leads our company with vision and integrity.</p>
+                        <div class="flex space-x-3">
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1288&q=80" alt="Team Member" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-1">Sarah Ahmed</h3>
+                        <p class="text-gray-500 mb-4">Chief Operating Officer</p>
+                        <p class="text-gray-600 mb-4">Sarah oversees all operational aspects of our projects, ensuring timely delivery and the highest quality standards.</p>
+                        <div class="flex space-x-3">
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" alt="Team Member" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-1">Imran Khan</h3>
+                        <p class="text-gray-500 mb-4">Chief Architect</p>
+                        <p class="text-gray-600 mb-4">Imran leads our design team, bringing innovative architectural solutions that blend aesthetics with functionality.</p>
+                        <div class="flex space-x-3">
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Partners -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Our Partners</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">We collaborate with industry leaders to deliver exceptional quality and service.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center" data-aos="fade-up">
+                <div class="p-4 grayscale hover:grayscale-0 transition-all duration-300">
+                    <img src="https://via.placeholder.com/150x80?text=Partner+1" alt="Partner" class="mx-auto">
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition-all duration-300">
+                    <img src="https://via.placeholder.com/150x80?text=Partner+2" alt="Partner" class="mx-auto">
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition-all duration-300">
+                    <img src="https://via.placeholder.com/150x80?text=Partner+3" alt="Partner" class="mx-auto">
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition-all duration-300">
+                    <img src="https://via.placeholder.com/150x80?text=Partner+4" alt="Partner" class="mx-auto">
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition-all duration-300">
+                    <img src="https://via.placeholder.com/150x80?text=Partner+5" alt="Partner" class="mx-auto">
+                </div>
+                <div class="p-4 grayscale hover:grayscale-0 transition-all duration-300">
+                    <img src="https://via.placeholder.com/150x80?text=Partner+6" alt="Partner" class="mx-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 md:py-24 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="zoom-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Join the Abdullah City Community</h2>
+                <p class="text-xl text-gray-200 mb-8 max-w-3xl mx-auto">Be part of Pakistan's most innovative and sustainable real estate development.</p>
+                <a href="contact.html" class="bg-secondary hover:bg-secondary/90 text-primary font-bold px-8 py-4 rounded-md inline-block transition-all duration-300">Contact Us Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12 mb-6">
+                    <p class="text-gray-400 mb-6">Abdullah City Pakistan is a spectacular real estate market combining elegance, advancement and the idea of communal living.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">About Us</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Features</a></li>
+                        <li><a href="blogs.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Blogs</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Features -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Features</h3>
+                    <ul class="space-y-3">
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Residential Properties</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Commercial Spaces</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">CG Farm Houses</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Smart Villas</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Business District</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">Ottomon Empire Plaza opposite amazon mall main GT Road, Islamabad</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-secondary"></i>
+                            <span class="text-gray-400">051-111-645-645</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-secondary"></i>
+                            <span class="text-gray-400">info@abdullahcity.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-gray-400 text-center">&copy; 2023 Abdullah City. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

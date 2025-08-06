@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs - Abdullah City</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f2454',
+                        secondary: '#d4af37',
+                        light: '#f8f9fa',
+                        dark: '#1a1a1a'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-light">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center">
+                        <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12">
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Home</a>
+                        <a href="about.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">About</a>
+                        <a href="features.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Features</a>
+                        <a href="blogs.html" class="text-primary font-medium border-b-2 border-secondary px-1 py-2">Blogs</a>
+                        <a href="contact.html" class="text-gray-700 hover:text-primary font-medium px-1 py-2 hover:border-b-2 hover:border-secondary transition-all duration-300">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="contact.html" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md font-medium transition-all duration-300">Get in Touch</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-primary hover:bg-gray-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col">
+                    <a href="index.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">About</a>
+                    <a href="features.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Features</a>
+                    <a href="blogs.html" class="text-primary font-medium block px-3 py-2 rounded-md bg-gray-100">Blogs</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary hover:bg-gray-100 block px-3 py-2 rounded-md font-medium">Contact</a>
+                    <a href="contact.html" class="bg-primary text-white block px-3 py-2 rounded-md font-medium mt-2 text-center">Get in Touch</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative bg-primary py-20 md:py-28">
+        <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1773&q=80" alt="Blogs" class="w-full h-full object-cover opacity-20">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4" data-aos="fade-up">Our Blog</h1>
+            <p class="text-xl text-gray-200 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">Stay updated with the latest news, trends, and insights from the real estate industry.</p>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="py-12 bg-white border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#" class="bg-primary text-white px-6 py-2 rounded-full font-medium transition-all duration-300">All</a>
+                <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-medium transition-all duration-300">Real Estate Tips</a>
+                <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-medium transition-all duration-300">Investment</a>
+                <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-medium transition-all duration-300">Market Trends</a>
+                <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-medium transition-all duration-300">Property Guides</a>
+                <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-700 px-6 py-2 rounded-full font-medium transition-all duration-300">Company News</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Blog Post -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center" data-aos="fade-up">
+                <div class="overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1773&q=80" alt="Featured Blog" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                </div>
+                <div>
+                    <div class="flex items-center mb-4">
+                        <span class="bg-secondary/20 text-secondary px-3 py-1 rounded-full text-sm font-medium">Featured</span>
+                        <span class="mx-2 text-gray-400">|</span>
+                        <span class="text-gray-500 text-sm">June 15, 2023</span>
+                    </div>
+                    <h2 class="text-3xl font-bold text-primary mb-4">The Future of Real Estate in Pakistan: Trends to Watch</h2>
+                    <p class="text-gray-600 mb-6">The real estate market in Pakistan is evolving rapidly, with new trends and innovations shaping the industry. From smart homes to sustainable development, discover the key trends that will define the future of real estate in Pakistan.</p>
+                    <div class="flex items-center mb-6">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Author" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <p class="font-medium text-gray-800">Ahmed Khan</p>
+                            <p class="text-gray-500 text-sm">Real Estate Analyst</p>
+                        </div>
+                    </div>
+                    <a href="#" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md font-medium inline-block transition-all duration-300">Read Full Article</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Blog Post" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Real Estate Tips</span>
+                            <span class="ml-auto text-gray-500 text-sm">May 28, 2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">5 Things to Consider Before Buying Your First Home</h3>
+                        <p class="text-gray-600 mb-4">Buying your first home is a significant milestone. Here are five essential factors to consider before making this important investment.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <span class="text-gray-600 text-sm">Fatima Zaidi</span>
+                            </div>
+                            <a href="#" class="text-secondary hover:text-primary transition-colors duration-300">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Blog Post" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Investment</span>
+                            <span class="ml-auto text-gray-500 text-sm">May 15, 2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">The Benefits of Investing in Commercial Real Estate</h3>
+                        <p class="text-gray-600 mb-4">Commercial real estate can offer higher returns and more stable income compared to residential properties. Learn about the advantages.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <span class="text-gray-600 text-sm">Usman Ali</span>
+                            </div>
+                            <a href="#" class="text-secondary hover:text-primary transition-colors duration-300">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Blog Post" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Market Trends</span>
+                            <span class="ml-auto text-gray-500 text-sm">May 5, 2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Smart Homes: The New Standard in Modern Living</h3>
+                        <p class="text-gray-600 mb-4">Smart home technology is revolutionizing the way we live. Discover how integrated systems are becoming the new standard in residential properties.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <span class="text-gray-600 text-sm">Ayesha Malik</span>
+                            </div>
+                            <a href="#" class="text-secondary hover:text-primary transition-colors duration-300">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Blog Post" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Property Guides</span>
+                            <span class="ml-auto text-gray-500 text-sm">April 22, 2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">A Complete Guide to Property Taxes in Pakistan</h3>
+                        <p class="text-gray-600 mb-4">Understanding property taxes is essential for any real estate investor or homeowner. This guide explains everything you need to know.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <span class="text-gray-600 text-sm">Ahmed Khan</span>
+                            </div>
+                            <a href="#" class="text-secondary hover:text-primary transition-colors duration-300">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 5 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1753&q=80" alt="Blog Post" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Company News</span>
+                            <span class="ml-auto text-gray-500 text-sm">April 10, 2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Abdullah City Launches New Phase of Residential Properties</h3>
+                        <p class="text-gray-600 mb-4">We're excited to announce the launch of a new phase of residential properties in Abdullah City, featuring modern designs and premium amenities.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <span class="text-gray-600 text-sm">Fatima Zaidi</span>
+                            </div>
+                            <a href="#" class="text-secondary hover:text-primary transition-colors duration-300">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 6 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80" alt="Blog Post" class="w-full h-56 object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Real Estate Tips</span>
+                            <span class="ml-auto text-gray-500 text-sm">March 28, 2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">How to Increase Your Property's Value Before Selling</h3>
+                        <p class="text-gray-600 mb-4">Planning to sell your property? Learn about simple yet effective improvements that can significantly increase your property's market value.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Author" class="w-8 h-8 rounded-full mr-2">
+                                <span class="text-gray-600 text-sm">Usman Ali</span>
+                            </div>
+                            <a href="#" class="text-secondary hover:text-primary transition-colors duration-300">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="mt-12 flex justify-center" data-aos="fade-up">
+                <nav class="inline-flex rounded-md shadow">
+                    <a href="#" class="py-2 px-4 bg-white border border-gray-300 rounded-l-md text-gray-700 hover:bg-gray-50">
+                        <i class="fas fa-chevron-left"></i>
+                    </a>
+                    <a href="#" class="py-2 px-4 bg-primary border border-primary text-white">
+                        1
+                    </a>
+                    <a href="#" class="py-2 px-4 bg-white border border-gray-300 text-gray-700 hover:bg-gray-50">
+                        2
+                    </a>
+                    <a href="#" class="py-2 px-4 bg-white border border-gray-300 text-gray-700 hover:bg-gray-50">
+                        3
+                    </a>
+                    <span class="py-2 px-4 bg-white border border-gray-300 text-gray-700">
+                        ...
+                    </span>
+                    <a href="#" class="py-2 px-4 bg-white border border-gray-300 text-gray-700 hover:bg-gray-50">
+                        8
+                    </a>
+                    <a href="#" class="py-2 px-4 bg-white border border-gray-300 rounded-r-md text-gray-700 hover:bg-gray-50">
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-4">Subscribe to Our Newsletter</h2>
+                    <p class="text-gray-200 mb-6">Stay updated with the latest news, market trends, and exclusive offers from Abdullah City. We promise not to spam your inbox!</p>
+                </div>
+                <div data-aos="fade-left">
+                    <form class="flex flex-col sm:flex-row gap-4">
+                        <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-md focus:outline-none text-gray-800">
+                        <button type="submit" class="bg-secondary hover:bg-secondary/90 text-primary font-bold px-6 py-3 rounded-md transition-all duration-300">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <img src="https://via.placeholder.com/150x50?text=Abdullah+City" alt="Abdullah City Logo" class="h-12 mb-6">
+                    <p class="text-gray-400 mb-6">Abdullah City Pakistan is a spectacular real estate market combining elegance, advancement and the idea of communal living.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">About Us</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Features</a></li>
+                        <li><a href="blogs.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Blogs</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Features -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Features</h3>
+                    <ul class="space-y-3">
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Residential Properties</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Commercial Spaces</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">CG Farm Houses</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Smart Villas</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-secondary transition-colors duration-300">Business District</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-secondary"></i>
+                            <span class="text-gray-400">Ottomon Empire Plaza opposite amazon mall main GT Road, Islamabad</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3 text-secondary"></i>
+                            <span class="text-gray-400">051-111-645-645</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-secondary"></i>
+                            <span class="text-gray-400">info@abdullahcity.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-gray-400 text-center">&copy; 2023 Abdullah City. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
